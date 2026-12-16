@@ -4,6 +4,9 @@
 
 | Coursework project | Code and documentation |
 | --- | --- |
+| Retail image recommender | [Python PCA and k-nearest neighbours](https://github.com/pablodeandres2006-web/retail-image-recommender) |
+| Data Analytics I Scenario Week | [R analysis of Lisbon listings and retail seasonality](https://github.com/pablodeandres2006-web/data-analytics-i-scenario-week) |
+| Piecewise functions in Mathematica | [Wolfram Language coursework example](https://github.com/pablodeandres2006-web/mathematica-piecewise-functions) |
 | London Airbnb price prediction | [R analysis and model comparison](https://github.com/pablodeandres2006-web/london-airbnb-price-prediction) |
 | Healthcare patient segmentation | [Python k-means notebook](https://github.com/pablodeandres2006-web/healthcare-patient-segmentation) |
 | Marketing experiments and conjoint analysis | [R experiments and choice modelling](https://github.com/pablodeandres2006-web/marketing-science-experiments-and-conjoint) |
