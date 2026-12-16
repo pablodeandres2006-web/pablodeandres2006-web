@@ -1,5 +1,16 @@
 # Pablo de Andrés | UCL quantitative coursework
 
+## Project repositories
+
+| Coursework project | Code and documentation |
+| --- | --- |
+| London Airbnb price prediction | [R analysis and model comparison](https://github.com/pablodeandres2006-web/london-airbnb-price-prediction) |
+| Healthcare patient segmentation | [Python k-means notebook](https://github.com/pablodeandres2006-web/healthcare-patient-segmentation) |
+| Marketing experiments and conjoint analysis | [R experiments and choice modelling](https://github.com/pablodeandres2006-web/marketing-science-experiments-and-conjoint) |
+| Pricing and campaign evaluation | [R demand estimation and campaign analysis](https://github.com/pablodeandres2006-web/marketing-science-pricing-and-campaigns) |
+| Capital investment appraisal | [Python portfolio adaptation of the Finance II working check](https://github.com/pablodeandres2006-web/capital-investment-appraisal) |
+
+
 I study Management Science at University College London. My coursework uses R for statistical modelling, Python for algorithms and machine learning, Wolfram Mathematica for calculus and linear algebra, and Excel for financial modelling.
 
 | Module | Project or task | Software |
